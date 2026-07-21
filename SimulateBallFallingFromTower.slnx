@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SimulateBallFallingFromTower.vcxproj" Id="a3683051-81d3-4c13-a7a6-7424d96daf0a" />
+</Solution>
